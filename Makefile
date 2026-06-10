@@ -39,4 +39,4 @@ no-dirty:
 
 .PHONY: run
 run:
-	xcaddy run --envfile .env 
+	xcaddy -- run --envfile .env 
