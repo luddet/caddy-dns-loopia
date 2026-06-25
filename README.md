@@ -35,7 +35,6 @@ This can be used together with the ACME DNS challenge.
 
 ### Caddyfile
 You can put the config in a [Caddyfile tls block](https://caddyserver.com/docs/caddyfile/directives/tls).
-Note that caddyserver/caddy#4177 must be solved before `propagation_timeout` is supported in Caddyfile.
 
 ```
 tls {
